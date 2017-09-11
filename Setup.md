@@ -1,10 +1,10 @@
 ## Instructions for setting up a *webmorph* project
 
-### Download *webmorph*
+### 1. Download *webmorph*
 
 Download compressed *webmorph* files [here](https://www.ocf.berkeley.edu/~luchang/webmorph/generator/webapplet0.9-20161017.zip) (version 0.9, 1 MB, 10/17/2016).
 
-### Create a Google Form
+### 2. Create a Google Form
 
 Create a [Google Form](https://www.google.com/forms/), where each entry represents one column in your resulting data table.  All entries need to be in **short answer** format.
 
@@ -15,14 +15,18 @@ Types of data that can currently be collected:
 * Point: you will be able to choose whether this collects the position of the point on the image (x,y) or a distance relative to a reference point (either the endpoint of a line or another point)
 * Count: collects the number of points placed
 
-### Customize steps using the *webmorph* Generator
+### 3. Customize steps using the *webmorph* Generator
 
 Submit the source code of the form to: https://www.ocf.berkeley.edu/~luchang/webmorph/generator.  This page automatically detects the Google Form input fields and provides an interface to designate data type, viewing order, and more.
 
+### 4. Copy generator output and update files
 
-### Host online
+Replace map.json in the root directory with your own.
+Place all images you would like processed in the images/ folder.
 
-Upload the entire directory to a server that supports PHP (if you are unsure, please contact your hosting server).
+### 5. Host online
+
+Upload the entire directory to a web accessible server that supports PHP (if you are unsure, please contact your IT specialist).
 
 ## Instructions on including diagrams
 
