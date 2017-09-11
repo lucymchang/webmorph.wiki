@@ -1,6 +1,8 @@
 ## Instructions on setting up a *webmorph* project
-1. Create a [Google Form](https://www.google.com/forms/), where each entry represents one column in your resulting data table.  These need to be in short answer format.
+1. Download archived *webmorph* files [here](https://www.ocf.berkeley.edu/~luchang/webmorph/generator/webapplet0.9-20161017.zip) (version 0.9, 1 MB, 10/17/2016).
+
+2. Create a [Google Form](https://www.google.com/forms/), where each entry represents one column in your resulting data table.  All entries need to be in **short answer** format.
 
 Each entry in the Google Form will collect one measurement.  In addition to the user-generated data, there must be two entries required by *webmorph* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
 
-2. Submit the source code of the form to: https://www.ocf.berkeley.edu/~luchang/webmorph/generator.  This page automatically detects the Google Form input fields and provides an interface to designate data type, viewing order, and more.
+3. Submit the source code of the form to: https://www.ocf.berkeley.edu/~luchang/webmorph/generator.  This page automatically detects the Google Form input fields and provides an interface to designate data type, viewing order, and more.
