@@ -5,6 +5,11 @@
 
 Each entry in the Google Form will collect one measurement.  In addition to the user-generated data, there must be two entries required by *webmorph* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
 
+Types of data that can currently be collected:
+* Line: collects the distance of the line drawn
+* Point: you will be able to choose whether this collects the position of the point on the image (x,y) or a distance relative to a reference point (either the endpoint of a line or another point)
+* Count: collects the number of points placed
+
 3. Submit the source code of the form to: https://www.ocf.berkeley.edu/~luchang/webmorph/generator.  This page automatically detects the Google Form input fields and provides an interface to designate data type, viewing order, and more.
 
 
