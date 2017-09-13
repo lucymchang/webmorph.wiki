@@ -6,6 +6,8 @@ Download compressed *webmorph* files [here](https://www.ocf.berkeley.edu/~luchan
 
 ### 2. Create a Google Form
 
+For a general tutorial on how to use Google Forms, click [here](https://gsuite.google.com/learning-center/products/forms/get-started/).
+
 Create a [Google Form](https://www.google.com/forms/), where each entry represents one column in your resulting data table.  All entries need to be in **short answer** format.
 
 Each entry in the Google Form will collect one measurement.  In addition to the user-generated data, there must be two entries required by *webmorph* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
