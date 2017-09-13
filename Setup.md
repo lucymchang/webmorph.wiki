@@ -6,7 +6,7 @@ Download compressed *webmorph* files [here](https://www.ocf.berkeley.edu/~luchan
 
 ### 2. Create a Google Form
 
-For a general tutorial on how to use Google Forms, click [here](https://gsuite.google.com/learning-center/products/forms/get-started/).
+For a general overview on how to use Google Forms, click [here](https://gsuite.google.com/learning-center/products/forms/get-started/).
 
 Create a [Google Form](https://www.google.com/forms/), where each entry represents one column in your resulting data table.  All entries need to be in **short answer** format.
 
