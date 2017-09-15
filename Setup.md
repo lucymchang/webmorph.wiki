@@ -10,6 +10,8 @@ For a general overview on how to use Google Forms, click [here](https://gsuite.g
 
 Create a [Google Form](https://www.google.com/forms/), where each entry represents one column in your resulting data table.  All entries need to be in **short answer** format.
 
+<img src="https://github.com/lucymchang/webmorph/blob/master/wiki/img/forms.png" width="500">
+
 Each entry in the Google Form will collect one measurement.  In addition to the user-generated data, there must be two entries required by *webmorph* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
 
 Types of data that can currently be collected:
