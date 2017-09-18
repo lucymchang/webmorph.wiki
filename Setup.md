@@ -1,8 +1,8 @@
-## Instructions for setting up a *webmorph* project
+## Instructions for setting up a *webmorph*-based project
 
 ### 1. Download *webmorph*
 
-Download compressed *webmorph* files [here](https://www.ocf.berkeley.edu/~luchang/webmorph/generator/webapplet0.9-20161017.zip) (version 0.9, 1 MB, 10/17/2016).
+Download compressed *webmorph* files [here](https://www.ocf.berkeley.edu/~luchang/webmorph/generator/webapplet0.9-20161017.zip) (version 0.9, 1 MB, 10/17/2016). Or clone the files from the [*webmorph* folder](https://github.com/lucymchang/webmorph/tree/master/webmorph) in the repository.
 
 ### 2. Create a Google Form
 
