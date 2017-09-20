@@ -2,13 +2,9 @@
 
 Below are step-by-step instructions for setting up a custom *webmorph* project.  If you have any questions, please email changlm at si dot edu.
 
-***
-
-## Download *webmorph*
+## Download *webmorph* files
 
 Download compressed *webmorph* files [here](https://www.ocf.berkeley.edu/~luchang/webmorph/generator/webapplet0.9-20161017.zip) (version 0.9, 1 MB, 10/17/2016). Or clone the files with the latest updates from the [*webmorph* folder](https://github.com/lucymchang/webmorph/tree/master/webmorph) in this repository.
-
-***
 
 ## Step 1. Create a Google Form
 
@@ -25,8 +21,6 @@ Create a new [Google Form](https://www.google.com/forms/), where each question r
 * Count: collects the number of points placed
 
 In addition to the user-generated data, there must be two entries required by *webmorph* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
-
-***
 
 ## Step 2. Customize steps using the *webmorph* Generator
 
@@ -50,20 +44,14 @@ Each item contains the following options:
 * **Description or instructions for this step** This text appears below the title of the step and serves as a place to describe the task.
 * **Would you like a distance returned using this?** This option appears for steps of type Line or Point. For lines and points, you may choose to collect a distance along the length of the line or from the point to either another point or from the START or END of a line.
 
-***
-
 ## Step 3. Copy generator output and update files
 
 Replace map.json in the root directory with your own.
 Place all images you would like processed in the images/ folder.
 
-***
-
 ## Step 4. Host online
 
 Upload the entire directory to a web accessible server that supports PHP (if you are unsure, please contact your IT specialist).
-
-***
 
 # Instructions on including diagrams
 
