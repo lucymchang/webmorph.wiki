@@ -14,16 +14,17 @@ Create a new [Google Form](https://www.google.com/forms/).  Populate this form w
 
 <img src="https://github.com/lucymchang/webmorph/blob/master/wiki/img/forms.png" width="80%">
 
-## *webmorph* supports the collection of three types of data:
+## *webmorph* supports the collection of a variety of data types
 
 ### Line
 
-collects the distance of the line drawn
+collects the *distance* of the line drawn
 (image of each)
 
 ### Point
 
-you will be able to choose whether this collects the position of the point on the image (x,y) or a distance relative to a reference point (either the endpoint of a line or another point).  The placement of this point can be constrained to a line.
+you will be able to choose whether this collects the *position* of the point on the image (x,y) or a *distance* relative to a reference point (either the endpoint of a line or another point).  The placement of this point can be constrained to a line.
+
 ### Count
 
 collects the number of points placed
