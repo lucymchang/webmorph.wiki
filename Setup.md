@@ -12,7 +12,7 @@ Download compressed *webmorph* files [here](https://www.ocf.berkeley.edu/~luchan
 
 Create a new [Google Form](https://www.google.com/forms/), where each question represents one column (or one field) in your resulting data table.  All entries need to be in **short answer** format.
 
-<img src="https://github.com/lucymchang/webmorph/blob/master/wiki/img/forms.png" width="500">
+<img src="https://github.com/lucymchang/webmorph/blob/master/wiki/img/forms.png" width="80%">
 
 *webmorph* supports the collection of three types of data:
 * Line: collects the distance of the line drawn
