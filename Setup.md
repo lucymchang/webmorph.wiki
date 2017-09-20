@@ -10,15 +10,23 @@ Download compressed *webmorph* files [here](https://www.ocf.berkeley.edu/~luchan
 
 *webmorph* is functionally a wrapper for a Google Form, providing an interface with additional features to aid in submitting and storing data.  For a general overview on how to use Google Forms, click [here](https://gsuite.google.com/learning-center/products/forms/get-started/).
 
-Create a new [Google Form](https://www.google.com/forms/), where each question represents one column (or one field) in your resulting data table.  All entries need to be in **short answer** format.
+Create a new [Google Form](https://www.google.com/forms/).  Populate this form with **short answer** format questions, where each question represents one column (or one field) in your resulting data table.
 
 <img src="https://github.com/lucymchang/webmorph/blob/master/wiki/img/forms.png" width="80%">
 
-*webmorph* supports the collection of three types of data:
-* Line: collects the distance of the line drawn
+## *webmorph* supports the collection of three types of data:
+
+### Line
+
+collects the distance of the line drawn
 (image of each)
-* Point: you will be able to choose whether this collects the position of the point on the image (x,y) or a distance relative to a reference point (either the endpoint of a line or another point).  The placement of this point can be constrained to a line.
-* Count: collects the number of points placed
+
+### Point
+
+you will be able to choose whether this collects the position of the point on the image (x,y) or a distance relative to a reference point (either the endpoint of a line or another point).  The placement of this point can be constrained to a line.
+### Count
+
+collects the number of points placed
 
 In addition to the user-generated data, there must be two entries required by *webmorph* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
 
