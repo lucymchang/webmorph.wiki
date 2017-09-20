@@ -10,7 +10,7 @@ Download compressed *webmorph* files [here](https://www.ocf.berkeley.edu/~luchan
 
 ***
 
-## Create a Google Form
+## Step 1. Create a Google Form
 
 *webmorph* is functionally a wrapper for a Google Form, providing an interface with additional features to aid in submitting and storing data.  For a general overview on how to use Google Forms, click [here](https://gsuite.google.com/learning-center/products/forms/get-started/).
 
@@ -28,7 +28,7 @@ In addition to the user-generated data, there must be two entries required by *w
 
 ***
 
-## Customize steps using the *webmorph* Generator
+## Step 2. Customize steps using the *webmorph* Generator
 
 Navigate to the [*webmorph* Generator](https://www.ocf.berkeley.edu/~luchang/webmorph/generator).  This page automatically detects the Google Form input fields and provides an interface to designate data types to collect, viewing order, and more.
 
@@ -52,14 +52,14 @@ Each item contains the following options:
 
 ***
 
-## Copy generator output and update files
+## Step 3. Copy generator output and update files
 
 Replace map.json in the root directory with your own.
 Place all images you would like processed in the images/ folder.
 
 ***
 
-## Host online
+## Step 4. Host online
 
 Upload the entire directory to a web accessible server that supports PHP (if you are unsure, please contact your IT specialist).
 
